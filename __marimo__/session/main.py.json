@@ -6,13 +6,111 @@
   },
   "cells": [
     {
-      "id": "lEQa",
-      "code_hash": null,
+      "id": "Hbol",
+      "code_hash": "f5e83b4abff1c1bd8d0bae4eae7af66a",
       "outputs": [
         {
           "type": "data",
           "data": {
             "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "751ef24f139e71658b152c6947ce6abc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='MJUe-0' random-id='cf6fec30-6b91-8582-18d0-eb05d32d37d5'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;InvoiceNo&#92;&quot;:536365,&#92;&quot;StockCode&#92;&quot;:&#92;&quot;85123A&#92;&quot;,&#92;&quot;Description&#92;&quot;:&#92;&quot;WHITE HANGING HEART T-LIGHT HOLDER&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:6,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:26:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:2.55,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536365,&#92;&quot;StockCode&#92;&quot;:71053,&#92;&quot;Description&#92;&quot;:&#92;&quot;WHITE METAL LANTERN&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:6,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:26:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:3.39,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536365,&#92;&quot;StockCode&#92;&quot;:&#92;&quot;84406B&#92;&quot;,&#92;&quot;Description&#92;&quot;:&#92;&quot;CREAM CUPID HEARTS COAT HANGER&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:8,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:26:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:2.75,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536365,&#92;&quot;StockCode&#92;&quot;:&#92;&quot;84029G&#92;&quot;,&#92;&quot;Description&#92;&quot;:&#92;&quot;KNITTED UNION FLAG HOT WATER BOTTLE&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:6,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:26:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:3.39,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536365,&#92;&quot;StockCode&#92;&quot;:&#92;&quot;84029E&#92;&quot;,&#92;&quot;Description&#92;&quot;:&#92;&quot;RED WOOLLY HOTTIE WHITE HEART.&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:6,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:26:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:3.39,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536365,&#92;&quot;StockCode&#92;&quot;:22752,&#92;&quot;Description&#92;&quot;:&#92;&quot;SET 7 BABUSHKA NESTING BOXES&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:2,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:26:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:7.65,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536365,&#92;&quot;StockCode&#92;&quot;:21730,&#92;&quot;Description&#92;&quot;:&#92;&quot;GLASS STAR FROSTED T-LIGHT HOLDER&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:6,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:26:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:4.25,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536366,&#92;&quot;StockCode&#92;&quot;:22633,&#92;&quot;Description&#92;&quot;:&#92;&quot;HAND WARMER UNION JACK&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:6,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:28:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:1.85,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536366,&#92;&quot;StockCode&#92;&quot;:22632,&#92;&quot;Description&#92;&quot;:&#92;&quot;HAND WARMER RED POLKA DOT&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:6,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:28:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:1.85,&#92;&quot;CustomerID&#92;&quot;:17850.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;InvoiceNo&#92;&quot;:536367,&#92;&quot;StockCode&#92;&quot;:84879,&#92;&quot;Description&#92;&quot;:&#92;&quot;ASSORTED COLOUR BIRD ORNAMENT&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:32,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-01 08:34:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:1.69,&#92;&quot;CustomerID&#92;&quot;:13047.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;}]&quot;' data-total-rows='541909' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;InvoiceNo&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;StockCode&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Description&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Quantity&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;InvoiceDate&quot;,[&quot;datetime&quot;,&quot;datetime64[us]&quot;]],[&quot;UnitPrice&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;CustomerID&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;Country&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "1468395371f24aace358beab3275cc65",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1>Data Understanding:</span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "ca798030c22cedee650a7458fbff7084",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "<class 'pandas.DataFrame'>\nRangeIndex: 541909 entries, 0 to 541908\nData columns (total 8 columns):\n #   Column       Non-Null Count   Dtype         \n---  ------       --------------   -----         \n 0   InvoiceNo    541909 non-null  object        \n 1   StockCode    541909 non-null  object        \n 2   Description  540455 non-null  object        \n 3   Quantity     541909 non-null  int64         \n 4   InvoiceDate  541909 non-null  datetime64[us]\n 5   UnitPrice    541909 non-null  float64       \n 6   CustomerID   406829 non-null  float64       \n 7   Country      541909 non-null  str           \ndtypes: datetime64[us](1), float64(2), int64(1), object(3), str(1)\nmemory usage: 33.1+ MB\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "0b76e22ee09e5bc74f6f7caa856c8df1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='lEQa-0' random-id='fbe31e5e-4c32-df01-acc3-fd49ac8188f7'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:&#92;&quot;InvoiceNo&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;StockCode&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;Description&#92;&quot;,&#92;&quot;value&#92;&quot;:1454},{&#92;&quot;&#92;&quot;:&#92;&quot;Quantity&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;InvoiceDate&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;UnitPrice&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;CustomerID&#92;&quot;,&#92;&quot;value&#92;&quot;:135080},{&#92;&quot;&#92;&quot;:&#92;&quot;Country&#92;&quot;,&#92;&quot;value&#92;&quot;:0}]&quot;' data-total-rows='8' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;value&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "66f6012245a34f8655420855cf3efdbf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1>Data Cleaning:</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "c5c59fd321a65843a3d2048b4f13f45b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='Xref-0' random-id='80fdcfc6-d780-04fe-e7bc-21ff7610dc42'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:&#92;&quot;InvoiceNo&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;StockCode&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;Description&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;Quantity&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;InvoiceDate&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;UnitPrice&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;CustomerID&#92;&quot;,&#92;&quot;value&#92;&quot;:0},{&#92;&quot;&#92;&quot;:&#92;&quot;Country&#92;&quot;,&#92;&quot;value&#92;&quot;:0}]&quot;' data-total-rows='8' data-total-columns='1' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='false' data-page-size='10' data-field-types='[[&quot;value&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='false' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "QFtQ",
+      "code_hash": "85647f33e11ff007969e94bb3ceab0cf",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='QFtQ-0' random-id='3e49d03c-a7c4-8403-c12e-58eed56eb74e'><marimo-table data-initial-value='[]' data-label='null' data-data='&quot;[{&#92;&quot;&#92;&quot;:9302,&#92;&quot;InvoiceNo&#92;&quot;:537197,&#92;&quot;StockCode&#92;&quot;:22841,&#92;&quot;Description&#92;&quot;:&#92;&quot;ROUND CAKE TIN VINTAGE GREEN&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:1,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-05 14:02:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:12647.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;Germany&#92;&quot;},{&#92;&quot;&#92;&quot;:33576,&#92;&quot;InvoiceNo&#92;&quot;:539263,&#92;&quot;StockCode&#92;&quot;:22580,&#92;&quot;Description&#92;&quot;:&#92;&quot;ADVENT CALENDAR GINGHAM SACK&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:4,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-16 14:36:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:16560.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;&#92;&quot;:40089,&#92;&quot;InvoiceNo&#92;&quot;:539722,&#92;&quot;StockCode&#92;&quot;:22423,&#92;&quot;Description&#92;&quot;:&#92;&quot;REGENCY CAKESTAND 3 TIER&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:10,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2010-12-21 13:45:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:14911.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;EIRE&#92;&quot;},{&#92;&quot;&#92;&quot;:47068,&#92;&quot;InvoiceNo&#92;&quot;:540372,&#92;&quot;StockCode&#92;&quot;:22090,&#92;&quot;Description&#92;&quot;:&#92;&quot;PAPER BUNTING RETROSPOT&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:24,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2011-01-06 16:41:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:13081.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;&#92;&quot;:47070,&#92;&quot;InvoiceNo&#92;&quot;:540372,&#92;&quot;StockCode&#92;&quot;:22553,&#92;&quot;Description&#92;&quot;:&#92;&quot;PLASTERS IN TIN SKULLS&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:24,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2011-01-06 16:41:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:13081.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;&#92;&quot;:56674,&#92;&quot;InvoiceNo&#92;&quot;:541109,&#92;&quot;StockCode&#92;&quot;:22168,&#92;&quot;Description&#92;&quot;:&#92;&quot;ORGANISER WOOD ANTIQUE WHITE &#92;&quot;,&#92;&quot;Quantity&#92;&quot;:1,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2011-01-13 15:10:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:15107.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;&#92;&quot;:86789,&#92;&quot;InvoiceNo&#92;&quot;:543599,&#92;&quot;StockCode&#92;&quot;:&#92;&quot;84535B&#92;&quot;,&#92;&quot;Description&#92;&quot;:&#92;&quot;FAIRY CAKES NOTEBOOK A6 SIZE&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:16,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2011-02-10 13:08:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:17560.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;&#92;&quot;:130188,&#92;&quot;InvoiceNo&#92;&quot;:547417,&#92;&quot;StockCode&#92;&quot;:22062,&#92;&quot;Description&#92;&quot;:&#92;&quot;CERAMIC BOWL WITH LOVE HEART DESIGN&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:36,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2011-03-23 10:25:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:13239.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;&#92;&quot;:139453,&#92;&quot;InvoiceNo&#92;&quot;:548318,&#92;&quot;StockCode&#92;&quot;:22055,&#92;&quot;Description&#92;&quot;:&#92;&quot;MINI CAKE STAND  HANGING STRAWBERY&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:5,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2011-03-30 12:45:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:13113.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;},{&#92;&quot;&#92;&quot;:145208,&#92;&quot;InvoiceNo&#92;&quot;:548871,&#92;&quot;StockCode&#92;&quot;:22162,&#92;&quot;Description&#92;&quot;:&#92;&quot;HEART GARLAND RUSTIC PADDED&#92;&quot;,&#92;&quot;Quantity&#92;&quot;:2,&#92;&quot;InvoiceDate&#92;&quot;:&#92;&quot;2011-04-04 14:42:00&#92;&quot;,&#92;&quot;UnitPrice&#92;&quot;:0.0,&#92;&quot;CustomerID&#92;&quot;:14410.0,&#92;&quot;Country&#92;&quot;:&#92;&quot;United Kingdom&#92;&quot;}]&quot;' data-total-rows='40' data-total-columns='8' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='[[&quot;InvoiceNo&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;StockCode&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Description&quot;,[&quot;string&quot;,&quot;object&quot;]],[&quot;Quantity&quot;,[&quot;integer&quot;,&quot;int64&quot;]],[&quot;InvoiceDate&quot;,[&quot;datetime&quot;,&quot;datetime64[us]&quot;]],[&quot;UnitPrice&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;CustomerID&quot;,[&quot;number&quot;,&quot;float64&quot;]],[&quot;Country&quot;,[&quot;string&quot;,&quot;str&quot;]]]' data-show-filters='true' data-show-download='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='[[&quot;&quot;,[&quot;integer&quot;,&quot;int64&quot;]]]' data-hidden-columns='[]' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
           }
         }
       ],
